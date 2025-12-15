@@ -46,7 +46,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         ];
 
         if (file_put_contents($file, json_encode($users, JSON_PRETTY_PRINT))) {
-            $successMsg = "🎉 Registration Successful!";
+            $successMsg = "Registration Successful!";
             $name = $email = $password = $confirm_password = "";
         } else {
             die("Error: Cannot save data to 'users.json'. Check file permissions.");
